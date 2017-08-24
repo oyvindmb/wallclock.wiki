@@ -4,8 +4,6 @@ Welcome to the wallclock wiki!
 
 My wallclock is a clock made of a 120cm wooden hoop with Neopixel LED lights mounted on the back. One LED on each second on the clock. The LEDs illuminate the wall behind the wooden hoop, which is mounted about 10cm out from the wall.
 
-![](https://mberntsen.no/pictures/github/Photo-2017-08-24-19-24-25_1905.JPG)
-
 The wooden hoop is cut out of some surplus wood panelling i purchased at my local hardware store, but many different materials would do just as well. For practical reasons I cut the hoop out of two pieces of wood panelling, and later mounted the two pieces together using a couple of metal plates. This is inelegant but not noticeable where I've hung the clock. Cutting the whole clock out of a single board of plywood is possible, but not very practical, since the hoop is prone to cracking or breaking while handled. I used a diameter of 120 cm for the whole clock and around 5 cm for the actual hoop. Alternate sizes are just as easy to make, just make sure that the hoop is big enough that the neopixel pads don't overlap, making connecting them difficult.
 
 An alternate solution could be to 3D print the clock in 12 equal sections with a snapping mechanism to mount each to the other.
@@ -26,4 +24,6 @@ I used Particles own online development environment to program the Photon. I use
 ![](https://mberntsen.com/pictures/github/Photo-2017-08-24-19-24-25_1905.JPG)
 ![](https://mberntsen.com/pictures/github/Photo-2017-08-24-19-24-31_1906.JPG)
 
-Mounting and soldering each neopixel is by far the most time consuming part of this project. I used two sided tape to fasten the neopixels, and wires to connect each neopixel to the next. This was cumbersome, so using something like a liquid solder or solder paste could save you a lot of time. Since each hour neopixel is flipped, you'll need to use at least one isolated wire to cross paths on each side of the flipped neopixel.
+Mounting and soldering each neopixel is by far the most time consuming part of this project. I used two sided tape to fasten the neopixels, and wires to connect each neopixel to the next. This was cumbersome, so using something like a liquid solder or solder paste could save you a lot of time. Since each hour neopixel is flipped, you'll need to use at least one isolated wire to cross paths on each side of the flipped neopixel. If you do choose to use wires to connect the neopixels, try to use a flexible wire. I used too stiff wire, which made soldering more difficult and caused breaks later due to wire tension.
+
+I chose to have the first neopixel in the neopixel strip to be mounted in the 1 second position, so my code takes this into account, so that LED address 0 is in position 1 of 60. Mounting the first neopixel in the 12 o'clock position might simplify the code a little.
